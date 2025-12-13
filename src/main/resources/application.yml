@@ -16,11 +16,7 @@ spring:
 #        native:
 #          search-locations: "classpath:/config"
 #          search-locations: "file:///Users//abhinavdevkar//Downloads//Udemy_Microservice//config"
-    rabbitmq:
-      host: "localhost"
-      port: 5672
-      username: "guest"
-      password: "guest"
+
 
 management:
   endpoints:
